@@ -40,7 +40,7 @@
 ### 4. Bukti Eksploitasi (Proof of Concept / PoC)
 > Pastikan gambar bukti sudah diunggah ke dalam folder `assets/` dan nama filenya sama persis (termasuk huruf besar dan kecil).
 
-![Bukti Eksploitasi Temuan 1](./assets/poc-1.png)
+![Bukti Eksploitasi Temuan 1]
 
 ### 5. Dampak (Impact)
 [Jelaskan risiko yang dapat terjadi apabila kerentanan ini dieksploitasi oleh penyerang, misalnya pencurian sesi, akses data pengguna lain, atau eksekusi kode.]
@@ -53,10 +53,6 @@
 ```
 
 ---
-## Temuan #2: [Judul Kerentanan]
-
-> Salin seluruh struktur **poin 1 sampai 6** dari Temuan #1 di atas untuk mendokumentasikan temuan kedua dan seterusnya.
-
 ## Temuan #2: [Judul Kerentanan]
 
 > Salin seluruh struktur **poin 1 sampai 6** dari Temuan #1 di atas untuk mendokumentasikan temuan kedua dan seterusnya.
